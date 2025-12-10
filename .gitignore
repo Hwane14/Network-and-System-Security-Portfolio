@@ -1,0 +1,16 @@
+# Ignore Anaconda environment project folders
+anaconda_projects/
+
+# Ignore Jupyter notebook checkpoints (autosaves)
+**/.ipynb_checkpoints/
+
+# Ignore Python cache files
+__pycache__/
+*.pyc
+
+# Ignore local virtual environments
+venv/
+.env/
+
+# Ignore lecture slides folder
+Lecture Slides/
